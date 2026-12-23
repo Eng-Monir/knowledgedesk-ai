@@ -1,0 +1,11 @@
+KNOWLEDGEDESK AI — PROJETO 3
+==========================
+1. Extraia tudo para uma pasta.
+2. Entre na pasta KnowledgeDesk_AI e clique INICIAR.bat.
+3. Mantenha a janela preta aberta. Abra http://127.0.0.1:8780 se precisar.
+4. Clique CARREGAR BASE DEMONSTRATIVA.
+5. Clique RETENÇÃO DE BACKUP e depois CONSULTAR DOCUMENTOS.
+6. Envie uma captura de tela ao ChatGPT.
+Não precisa instalar biblioteca, Node.js, Replit nem pagar. Para a primeira etapa, use o modo Busca e evidências.
+O modo IA generativa local é opcional e utiliza o Ollama que você já instalou.
+Para encerrar, pressione Ctrl+C no terminal.
