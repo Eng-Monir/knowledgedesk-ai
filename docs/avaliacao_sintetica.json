@@ -1,0 +1,273 @@
+{
+  "dataset": "synthetic_v1",
+  "answerable": 25,
+  "out_of_scope": 5,
+  "hit_at_1": 24,
+  "hit_at_4": 24,
+  "mrr_at_4": 0.96,
+  "out_of_scope_abstained": 5,
+  "mean_retrieval_ms": 0.35,
+  "cases": [
+    {
+      "question": "Qual o mínimo de caracteres da senha corporativa?",
+      "expected": "Política de acesso e senhas",
+      "retrieved": [
+        "Política de acesso e senhas"
+      ],
+      "rank": 1,
+      "abstained": false
+    },
+    {
+      "question": "A autenticação multifator é obrigatória para acessos remotos?",
+      "expected": "Política de acesso e senhas",
+      "retrieved": [
+        "Política de acesso e senhas",
+        "Manual de trabalho remoto"
+      ],
+      "rank": 1,
+      "abstained": false
+    },
+    {
+      "question": "Qual equipe aprova permissões de administradores?",
+      "expected": "Política de acesso e senhas",
+      "retrieved": [
+        "Política de acesso e senhas"
+      ],
+      "rank": 1,
+      "abstained": false
+    },
+    {
+      "question": "Qual é o prazo de retenção dos backups?",
+      "expected": "Procedimento de backup",
+      "retrieved": [
+        "Procedimento de backup"
+      ],
+      "rank": 1,
+      "abstained": false
+    },
+    {
+      "question": "Quando ocorre o backup completo?",
+      "expected": "Procedimento de backup",
+      "retrieved": [
+        "Procedimento de backup"
+      ],
+      "rank": 1,
+      "abstained": false
+    },
+    {
+      "question": "Qual a frequência do teste de restauração?",
+      "expected": "Procedimento de backup",
+      "retrieved": [],
+      "rank": null,
+      "abstained": true
+    },
+    {
+      "question": "O que fazer ao identificar phishing?",
+      "expected": "Resposta a incidentes de segurança",
+      "retrieved": [
+        "Resposta a incidentes de segurança"
+      ],
+      "rank": 1,
+      "abstained": false
+    },
+    {
+      "question": "Em quanto tempo escalar incidente crítico ao coordenador?",
+      "expected": "Resposta a incidentes de segurança",
+      "retrieved": [
+        "Resposta a incidentes de segurança"
+      ],
+      "rank": 1,
+      "abstained": false
+    },
+    {
+      "question": "Qual o SLA de chamados críticos?",
+      "expected": "Catálogo de atendimento e SLA",
+      "retrieved": [
+        "Catálogo de atendimento e SLA"
+      ],
+      "rank": 1,
+      "abstained": false
+    },
+    {
+      "question": "Qual o prazo dos chamados de prioridade alta?",
+      "expected": "Catálogo de atendimento e SLA",
+      "retrieved": [
+        "Catálogo de atendimento e SLA"
+      ],
+      "rank": 1,
+      "abstained": false
+    },
+    {
+      "question": "SLA contado em horas corridas?",
+      "expected": "Catálogo de atendimento e SLA",
+      "retrieved": [
+        "Catálogo de atendimento e SLA"
+      ],
+      "rank": 1,
+      "abstained": false
+    },
+    {
+      "question": "Qual equipe recebe falha da VPN?",
+      "expected": "Manual de trabalho remoto",
+      "retrieved": [
+        "Manual de trabalho remoto"
+      ],
+      "rank": 1,
+      "abstained": false
+    },
+    {
+      "question": "Após quantos minutos de inatividade a tela bloqueia?",
+      "expected": "Manual de trabalho remoto",
+      "retrieved": [
+        "Manual de trabalho remoto"
+      ],
+      "rank": 1,
+      "abstained": false
+    },
+    {
+      "question": "Quais são as categorias de classificação de documentos?",
+      "expected": "Governança e classificação de dados",
+      "retrieved": [
+        "Governança e classificação de dados"
+      ],
+      "rank": 1,
+      "abstained": false
+    },
+    {
+      "question": "Dados confidenciais podem ser enviados a ferramentas públicas de IA?",
+      "expected": "Governança e classificação de dados",
+      "retrieved": [
+        "Governança e classificação de dados",
+        "Manual de trabalho remoto"
+      ],
+      "rank": 1,
+      "abstained": false
+    },
+    {
+      "question": "Quem autoriza o compartilhamento externo do documento?",
+      "expected": "Governança e classificação de dados",
+      "retrieved": [
+        "Governança e classificação de dados"
+      ],
+      "rank": 1,
+      "abstained": false
+    },
+    {
+      "question": "Quais requisitos de mudança em produção incluem rollback?",
+      "expected": "Fluxo de mudanças de software",
+      "retrieved": [
+        "Fluxo de mudanças de software"
+      ],
+      "rank": 1,
+      "abstained": false
+    },
+    {
+      "question": "Quando ocorre o deploy regular?",
+      "expected": "Fluxo de mudanças de software",
+      "retrieved": [
+        "Fluxo de mudanças de software"
+      ],
+      "rank": 1,
+      "abstained": false
+    },
+    {
+      "question": "Quem autoriza mudanças emergenciais?",
+      "expected": "Fluxo de mudanças de software",
+      "retrieved": [
+        "Fluxo de mudanças de software"
+      ],
+      "rank": 1,
+      "abstained": false
+    },
+    {
+      "question": "Quando RH abre solicitação de admissão?",
+      "expected": "Integração de novos colaboradores",
+      "retrieved": [
+        "Integração de novos colaboradores"
+      ],
+      "rank": 1,
+      "abstained": false
+    },
+    {
+      "question": "Qual prazo do treinamento de segurança de novos colaboradores?",
+      "expected": "Integração de novos colaboradores",
+      "retrieved": [
+        "Integração de novos colaboradores"
+      ],
+      "rank": 1,
+      "abstained": false
+    },
+    {
+      "question": "Qual a frequência de revisão do inventário de equipamentos?",
+      "expected": "Gestão de ativos de TI",
+      "retrieved": [
+        "Gestão de ativos de TI"
+      ],
+      "rank": 1,
+      "abstained": false
+    },
+    {
+      "question": "O que exige devolução de notebook?",
+      "expected": "Gestão de ativos de TI",
+      "retrieved": [
+        "Gestão de ativos de TI",
+        "Manual de trabalho remoto"
+      ],
+      "rank": 1,
+      "abstained": false
+    },
+    {
+      "question": "Quando revisar o plano de continuidade?",
+      "expected": "Continuidade de negócios",
+      "retrieved": [
+        "Continuidade de negócios"
+      ],
+      "rank": 1,
+      "abstained": false
+    },
+    {
+      "question": "Qual o RTO de sistemas essenciais?",
+      "expected": "Continuidade de negócios",
+      "retrieved": [
+        "Continuidade de negócios"
+      ],
+      "rank": 1,
+      "abstained": false
+    },
+    {
+      "question": "Qual o cardápio do restaurante amanhã?",
+      "expected": null,
+      "retrieved": [],
+      "rank": null,
+      "abstained": true
+    },
+    {
+      "question": "Quem venceu a copa do mundo?",
+      "expected": null,
+      "retrieved": [],
+      "rank": null,
+      "abstained": true
+    },
+    {
+      "question": "Qual a tarifa de estacionamento?",
+      "expected": null,
+      "retrieved": [],
+      "rank": null,
+      "abstained": true
+    },
+    {
+      "question": "Qual é a capital da Noruega?",
+      "expected": null,
+      "retrieved": [],
+      "rank": null,
+      "abstained": true
+    },
+    {
+      "question": "Como trocar uma lâmpada fluorescente?",
+      "expected": null,
+      "retrieved": [],
+      "rank": null,
+      "abstained": true
+    }
+  ]
+}
